@@ -1,0 +1,1 @@
+//Encapsulation in Java refers to integrating data (variables) and code (methods) into a single unit
